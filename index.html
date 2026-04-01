@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revive Her — Holistic Wellness for Women</title>
+  <meta name="description" content="Holistic wellness for the woman who's done being depleted. Reclaim your energy, radiance and health with Morgan at Revive Her." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #F5F0E8;
+      --cream-dark: #EDE0CC;
+      --cream-light: #FDF8F2;
+      --walnut: #1E1008;
+      --walnut-mid: #2C1A0E;
+      --walnut-light: #3D2B1A;
+      --terracotta: #B87D4B;
+      --gold: #C4A882;
+      --gold-dark: #D4A96A;
+      --sand: #C9B99A;
+      --bark: #5C3D2E;
+      --bark-light: #7A6352;
+      --bark-muted: #9A7B5C;
+      --text-body: #6B5240;
+      --text-muted: #9A7B5C;
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Jost', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--cream);
+      color: var(--walnut-mid);
+      font-weight: 300;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── UTILITIES ── */
+    .serif { font-family: var(--serif); }
+    .italic { font-style: italic; }
+    .terracotta { color: var(--terracotta); }
+    .gold { color: var(--gold); }
+
+    /* ── NAVIGATION ── */
+    #site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--cream);
+      border-bottom: 0.5px solid var(--sand);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.1rem 3rem;
+      transition: box-shadow 0.3s;
+    }
+    #site-nav.scrolled { box-shadow: 0 2px 20px rgba(30,16,8,0.08); }
+
+    .nav-logo {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 300;
+      letter-spacing: 0.06em;
+      color: var(--walnut-mid);
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .nav-logo em { font-style: italic; color: var(--terracotta); }
+
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bark-light);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--terracotta); }
+
+    .nav-cta {
+      font-size: 11px;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      background: var(--walnut-mid);
+      color: #E8D9C0;
+      padding: 9px 22px;
+      border: none;
+      font-family: var(--sans);
+      cursor: pointer;
+      transition: background 0.2s;
+      text-decoration: none;
+    }
+    .nav-cta:hover { background: var(--bark); }
+
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .nav-hamburger span {
+      display: block;
+      width: 22px;
+      height: 1px;
+      background: var(--walnut-mid);
+      transition: all 0.3s;
+    }
+
+    /* ── PAGES ── */
+    .page { display: none; animation: fadeIn 0.4s ease; }
+    .page.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── SECTION LABELS ── */
+    .section-label {
+      font-size: 10px;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-bottom: 1.5rem;
+    }
+
+    /* ── BUTTONS ── */
+    .btn-primary {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      background: var(--walnut-mid);
+      color: #E8D9C0;
+      padding: 13px 28px;
+      border: none;
+      font-family: var(--sans);
+      font-weight: 400;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn-primary:hover { background: var(--bark); }
+
+    .btn-ghost {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      background: transparent;
+      color: var(--bark);
+      padding: 13px 28px;
+      border: 1px solid var(--sand);
+      font-family: var(--sans);
+      font-weight: 400;
+      cursor: pointer;
+      text-decoration: none;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-ghost:hover { border-color: var(--terracotta); color: var(--terracotta); }
+
+    .btn-terra {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      background: var(--terracotta);
+      color: var(--walnut);
+      padding: 13px 28px;
+      border: none;
+      font-family: var(--sans);
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .btn-terra:hover { opacity: 0.88; }
+
+    /* ════════════════════════════
+       HOME PAGE
+    ════════════════════════════ */
+
+    /* Hero */
+    .home-hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      min-height: 500px;
+    }
+    .home-hero-left {
+      padding: 5rem 3.5rem 4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-right: 0.5px solid var(--sand);
+    }
+    .hero-eyebrow {
+      font-size: 10px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 1.4rem;
+      font-weight: 500;
+    }
+    .hero-title {
+      font-family: var(--serif);
+      font-size: 58px;
+      font-weight: 300;
+      line-height: 1.08;
+      color: var(--walnut);
+      margin-bottom: 1.4rem;
+    }
+    .hero-title em { font-style: italic; color: var(--terracotta); }
+    .hero-tagline {
+      font-size: 14px;
+      color: var(--bark);
+      line-height: 1.8;
+      margin-bottom: 2.4rem;
+      font-weight: 300;
+      max-width: 360px;
+      border-left: 2px solid var(--gold);
+      padding-left: 1.1rem;
+    }
+    .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    .home-hero-right {
+      background: var(--walnut);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 3.5rem 2.8rem;
+    }
+    .hero-stat { border-top: 0.5px solid var(--walnut-light); padding-top: 1.5rem; margin-top: 1.5rem; }
+    .hero-stat:first-child { border-top: none; margin-top: 0; padding-top: 0; }
+    .hero-stat-num {
+      font-family: var(--serif);
+      font-size: 42px;
+      font-weight: 300;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 0.3rem;
+    }
+    .hero-stat-label { font-size: 12px; color: #7A5C3A; letter-spacing: 0.08em; font-weight: 300; }
+    .hero-pull {
+      font-family: var(--serif);
+      font-size: 17px;
+      font-style: italic;
+      color: #E8D9C0;
+      line-height: 1.65;
+      margin-top: auto;
+      padding-top: 2rem;
+      border-top: 0.5px solid var(--walnut-light);
+    }
+
+    /* Ticker */
+    .ticker-wrap {
+      background: var(--terracotta);
+      padding: 0.85rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    .ticker-inner {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--walnut);
+      font-weight: 500;
+      animation: ticker 28s linear infinite;
+    }
+    @keyframes ticker {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Pillars */
+    .home-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-bottom: 0.5px solid var(--sand);
+    }
+    .pillar {
+      padding: 2.8rem 2.2rem;
+      border-right: 0.5px solid var(--sand);
+      transition: background 0.2s;
+    }
+    .pillar:last-child { border-right: none; }
+    .pillar:hover { background: var(--cream-light); }
+    .pillar-num {
+      font-family: var(--serif);
+      font-size: 42px;
+      font-weight: 300;
+      color: var(--gold);
+      margin-bottom: 0.6rem;
+      line-height: 1;
+    }
+    .pillar-title {
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--bark);
+      margin-bottom: 0.8rem;
+      font-weight: 500;
+    }
+    .pillar-desc { font-size: 13px; color: var(--text-body); line-height: 1.8; }
+
+    /* Journal preview */
+    .home-journal { padding: 3.5rem 3rem; border-bottom: 0.5px solid var(--sand); }
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2rem;
+    }
+    .section-link {
+      font-size: 11px;
+      color: var(--terracotta);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .section-link:hover { opacity: 0.7; }
+    .articles-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 14px;
+    }
+    .article-main {
+      background: var(--walnut);
+      padding: 2.2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      min-height: 260px;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+    .article-main:hover { opacity: 0.92; }
+    .article-tag {
+      font-size: 9px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--bark-muted);
+      margin-bottom: 0.8rem;
+    }
+    .article-title {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 300;
+      color: #E8D9C0;
+      line-height: 1.35;
+      margin-bottom: 0.5rem;
+    }
+    .article-title em { font-style: italic; color: var(--gold); }
+    .article-meta { font-size: 11px; color: #5C3D2E; }
+    .article-sm {
+      background: var(--cream-light);
+      border: 0.5px solid var(--sand);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+    .article-sm:hover { border-color: var(--terracotta); }
+    .article-sm-title {
+      font-family: var(--serif);
+      font-size: 17px;
+      font-weight: 400;
+      color: var(--walnut-mid);
+      line-height: 1.4;
+      margin-bottom: 0.5rem;
+    }
+    .article-sm-title em { font-style: italic; color: var(--bark); }
+    .article-sm-meta { font-size: 11px; color: var(--text-muted); margin-top: 1rem; }
+
+    /* Programs preview */
+    .home-programs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: 0.5px solid var(--sand);
+    }
+    .programs-left {
+      padding: 3.5rem 3rem;
+      border-right: 0.5px solid var(--sand);
+    }
+    .programs-intro {
+      font-family: var(--serif);
+      font-size: 32px;
+      font-weight: 300;
+      color: var(--walnut);
+      line-height: 1.3;
+      margin-bottom: 1.2rem;
+    }
+    .programs-intro em { font-style: italic; color: var(--terracotta); }
+    .programs-desc { font-size: 13px; color: var(--text-body); line-height: 1.85; margin-bottom: 2rem; }
+    .programs-right {
+      padding: 3.5rem 3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .program-card {
+      border: 0.5px solid var(--sand);
+      padding: 1.4rem 1.6rem;
+      background: var(--cream-light);
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .program-card:hover { border-color: var(--terracotta); background: #fff9f5; }
+    .program-tag {
+      font-size: 9px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+    }
+    .program-name {
+      font-family: var(--serif);
+      font-size: 18px;
+      color: var(--walnut-mid);
+      margin-bottom: 0.4rem;
+    }
+    .program-name em { font-style: italic; }
+    .program-desc { font-size: 12px; color: var(--bark-light); line-height: 1.65; font-weight: 300; }
+
+    /* Community strip */
+    .home-community {
+      background: var(--walnut);
+      padding: 4rem 3rem;
+      text-align: center;
+      border-bottom: 0.5px solid var(--walnut-light);
+    }
+    .community-label {
+      font-size: 10px;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: #7A5C3A;
+      margin-bottom: 1.2rem;
+    }
+    .community-title {
+      font-family: var(--serif);
+      font-size: 40px;
+      font-weight: 300;
+      color: #E8D9C0;
+      line-height: 1.3;
+      margin-bottom: 1rem;
+    }
+    .community-title em { font-style: italic; color: var(--gold); }
+    .community-sub {
+      font-size: 13px;
+      color: #7A6352;
+      line-height: 1.85;
+      max-width: 500px;
+      margin: 0 auto 2.5rem;
+    }
+    .community-stats {
+      display: flex;
+      justify-content: center;
+      gap: 4rem;
+      margin-bottom: 2.5rem;
+    }
+    .c-stat-num {
+      font-family: var(--serif);
+      font-size: 38px;
+      color: var(--gold);
+      font-weight: 300;
+    }
+    .c-stat-label { font-size: 11px; color: #5C3D2E; letter-spacing: 0.1em; margin-top: 3px; }
+
+    /* ════════════════════════════
+       ABOUT PAGE
+    ════════════════════════════ */
+    .about-hero {
+      background: var(--walnut);
+      padding: 5rem 3.5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+    .about-hero-eyebrow {
+      font-size: 10px;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: #7A5C3A;
+      margin-bottom: 1.2rem;
+    }
+    .about-hero-title {
+      font-family: var(--serif);
+      font-size: 52px;
+      font-weight: 300;
+      color: #E8D9C0;
+      line-height: 1.1;
+      margin-bottom: 1.4rem;
+    }
+    .about-hero-title em { font-style: italic; color: var(--gold); }
+    .about-hero-sub { font-size: 13px; color: #9A7B5C; line-height: 1.85; font-weight: 300; }
+    .about-hero-right {
+      border-left: 0.5px solid var(--walnut-light);
+      padding-left: 3rem;
+    }
+    .about-pull {
+      font-family: var(--serif);
+      font-size: 20px;
+      font-style: italic;
+      color: var(--gold);
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+    .about-hero-note { font-size: 12px; color: #7A5C3A; line-height: 1.8; font-weight: 300; }
+
+    .about-story {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      border-bottom: 0.5px solid var(--sand);
+    }
+    .about-story-left {
+      padding: 3.5rem 2.8rem;
+      border-right: 0.5px solid var(--sand);
+    }
+    .chapter { display: flex; gap: 1.4rem; margin-bottom: 2.2rem; }
+    .chapter-num {
+      font-family: var(--serif);
+      font-size: 34px;
+      font-weight: 300;
+      color: var(--gold);
+      line-height: 1;
+      min-width: 30px;
+    }
+    .chapter-title {
+      font-size: 11px;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--bark);
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+    }
+    .chapter-text { font-size: 13px; color: var(--text-body); line-height: 1.85; }
+    .about-story-right { padding: 3.5rem 2.8rem; display: flex; flex-direction: column; gap: 1.6rem; }
+    .blockquote {
+      border-left: 2px solid var(--gold);
+      padding: 1.2rem 0 1.2rem 1.8rem;
+    }
+    .blockquote-text {
+      font-family: var(--serif);
+      font-size: 20px;
+      font-style: italic;
+      color: var(--walnut-mid);
+      line-height: 1.55;
+      margin-bottom: 0.6rem;
+    }
+    .blockquote-attr { font-size: 11px; color: var(--text-muted); letter-spacing: 0.1em; }
+    .body-text { font-size: 13px; color: var(--text-body); line-height: 1.9; }
+    .body-text p { margin-bottom: 1.1rem; }
+    .body-text p:last-child { margin-bottom: 0; }
+    .body-text em { font-style: italic; color: var(--bark); }
+
+    .about-now {
+      background: var(--walnut-mid);
+      padding: 3.5rem 3rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+    }
+    .about-now-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #7A5C3A; margin-bottom: 1rem; }
+    .about-now-title {
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 300;
+      color: #E8D9C0;
+      line-height: 1.35;
+      margin-bottom: 1rem;
+    }
+    .about-now-title em { font-style: italic; color: var(--gold); }
+    .about-now-text { font-size: 13px; color: #9A7B5C; line-height: 1.85; }
+    .about-stats {
+      border-left: 0.5px solid var(--walnut-light);
+      padding-left: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+      justify-content: center;
+    }
+    .about-stat-num {
+      font-family: var(--serif);
+      font-size: 36px;
+      color: var(--gold);
+      font-weight: 300;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .about-stat-label { font-size: 12px; color: #7A5C3A; line-height: 1.5; font-weight: 300; }
+
+    .about-beliefs { padding: 3.5rem 3rem; border-bottom: 0.5px solid var(--sand); }
+    .about-beliefs-title {
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 300;
+      color: var(--walnut);
+      margin-bottom: 2rem;
+    }
+    .about-beliefs-title em { font-style: italic; color: var(--terracotta); }
+    .beliefs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .belief-card {
+      background: var(--cream-light);
+      border: 0.5px solid var(--sand);
+      padding: 1.6rem;
+    }
+    .belief-mark {
+      font-family: var(--serif);
+      font-size: 34px;
+      color: var(--gold);
+      font-weight: 300;
+      line-height: 1;
+      margin-bottom: 0.6rem;
+    }
+    .belief-text { font-size: 13px; color: var(--bark); line-height: 1.75; }
+
+    /* ════════════════════════════
+       JOURNAL PAGE
+    ════════════════════════════ */
+    .journal-hero {
+      background: var(--walnut);
+      padding: 4rem 3.5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: end;
+    }
+    .journal-hero-title {
+      font-family: var(--serif);
+      font-size: 52px;
+      font-weight: 300;
+      color: #E8D9C0;
+      line-height: 1.1;
+    }
+    .journal-hero-title em { font-style: italic; color: var(--gold); }
+    .journal-hero-right { }
+    .journal-hero-desc { font-size: 13px; color: #9A7B5C; line-height: 1.85; margin-bottom: 1.5rem; }
+    .journal-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .journal-tag {
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 0.5px solid var(--walnut-light);
+      color: #9A7B5C;
+      padding: 5px 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .journal-tag:hover,
+    .journal-tag.active { border-color: var(--terracotta); color: var(--terracotta); }
+
+    .journal-grid { padding: 3rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .journal-card {
+      background: var(--cream-light);
+      border: 0.5px solid var(--sand);
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+    .journal-card:hover { border-color: var(--terracotta); }
+    .journal-card-top { background: var(--walnut-mid); padding: 1.8rem 1.6rem; flex: 1; }
+    .journal-card-tag { font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--bark-muted); margin-bottom: 0.8rem; }
+    .journal-card-title {
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 300;
+      color: #E8D9C0;
+      line-height: 1.4;
+    }
+    .journal-card-title em { font-style: italic; color: var(--gold); }
+    .journal-card-bottom { padding: 1rem 1.6rem; display: flex; justify-content: space-between; align-items: center; }
+    .journal-card-meta { font-size: 11px; color: var(--text-muted); }
+    .journal-card-read { font-size: 11px; color: var(--terracotta); letter-spacing: 0.08em; }
+
+    .journal-newsletter {
+      background: var(--terracotta);
+      padding: 3.5rem 3rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .newsletter-title {
+      font-family: var(--serif);
+      font-size: 32px;
+      font-weight: 300;
+      color: var(--walnut);
+      line-height: 1.3;
+    }
+    .newsletter-title em { font-style: italic; }
+    .newsletter-sub { font-size: 13px; color: #4A2A10; line-height: 1.75; margin-top: 0.8rem; }
+    .newsletter-form { display: flex; flex-direction: column; gap: 10px; }
+    .newsletter-input {
+      padding: 13px 16px;
+      background: rgba(255,255,255,0.25);
+      border: 1px solid rgba(255,255,255,0.4);
+      color: var(--walnut);
+      font-family: var(--sans);
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .newsletter-input::placeholder { color: rgba(44,26,14,0.5); }
+    .newsletter-input:focus { border-color: var(--walnut); }
+
+    /* ════════════════════════════
+       PROGRAMS PAGE
+    ════════════════════════════ */
+    .programs-hero {
+      background: var(--walnut);
+      padding: 4.5rem 3.5rem;
+    }
+    .programs-hero-eyebrow { font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: #7A5C3A; margin-bottom: 1.2rem; }
+    .programs-hero-title {
+      font-family: var(--serif);
+      font-size: 52px;
+      font-weight: 300;
+      color: #E8D9C0;
+      line-height: 1.1;
+      max-width: 580px;
+      margin-bottom: 1.2rem;
+    }
+    .programs-hero-title em { font-style: italic; color: var(--gold); }
+    .programs-hero-sub { font-size: 14px; color: #9A7B5C; line-height: 1.8; max-width: 500px; }
+
+    .programs-featured {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: 0.5px solid var(--sand);
+    }
+    .program-featured-left {
+      background: var(--terracotta);
+      padding: 3.5rem 3rem;
+    }
+    .program-featured-tag { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--walnut); margin-bottom: 1.2rem; font-weight: 500; }
+    .program-featured-name {
+      font-family: var(--serif);
+      font-size: 38px;
+      font-weight: 300;
+      color: var(--walnut);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .program-featured-name em { font-style: italic; }
+    .program-featured-desc { font-size: 13px; color: #4A2A10; line-height: 1.85; margin-bottom: 2rem; }
+    .program-featured-detail { font-size: 12px; color: #3A1E0A; line-height: 1.7; }
+    .program-featured-detail strong { font-weight: 500; display: block; margin-bottom: 4px; }
+
+    .program-featured-right {
+      padding: 3.5rem 3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .program-module {
+      border: 0.5px solid var(--sand);
+      padding: 1.2rem 1.4rem;
+      background: var(--cream-light);
+    }
+    .program-module-num { font-family: var(--serif); font-size: 22px; color: var(--gold); font-weight: 300; margin-bottom: 3px; }
+    .program-module-title { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bark); font-weight: 500; margin-bottom: 4px; }
+    .program-module-desc { font-size: 12px; color: var(--text-body); line-height: 1.6; }
+
+    .programs-all { padding: 3.5rem 3rem; border-bottom: 0.5px solid var(--sand); }
+    .programs-all-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 2rem; }
+    .program-all-card {
+      border: 0.5px solid var(--sand);
+      background: var(--cream-light);
+      padding: 2rem 1.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+    .program-all-card:hover { border-color: var(--terracotta); }
+    .program-all-tag { font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--terracotta); font-weight: 500; }
+    .program-all-name { font-family: var(--serif); font-size: 20px; color: var(--walnut-mid); line-height: 1.3; }
+    .program-all-name em { font-style: italic; }
+    .program-all-desc { font-size: 12px; color: var(--text-body); line-height: 1.65; flex: 1; }
+    .program-all-meta { font-size: 11px; color: var(--text-muted); border-top: 0.5px solid var(--sand); padding-top: 0.8rem; margin-top: 0.4rem; }
+
+    /* ════════════════════════════
+       COMMUNITY PAGE
+    ════════════════════════════ */
+    .community-hero {
+      background: var(--walnut);
+      padding: 5rem 3.5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .community-hero-title {
+      font-family: var(--serif);
+      font-size: 52px;
+      font-weight: 300;
+      color: #E8D9C0;
+      line-height: 1.1;
+      margin-bottom: 1.2rem;
+    }
+    .community-hero-title em { font-style: italic; color: var(--gold); }
+    .community-hero-sub { font-size: 13px; color: #9A7B5C; line-height: 1.85; margin-bottom: 1.8rem; }
+    .community-hero-right { }
+    .community-testimonials { display: flex; flex-direction: column; gap: 14px; }
+    .testimonial {
+      background: var(--walnut-light);
+      padding: 1.4rem 1.6rem;
+      border-left: 2px solid var(--gold);
+    }
+    .testimonial-text { font-family: var(--serif); font-size: 15px; font-style: italic; color: #E8D9C0; line-height: 1.6; margin-bottom: 0.5rem; }
+    .testimonial-name { font-size: 11px; color: #7A5C3A; letter-spacing: 0.1em; }
+
+    .community-what {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-bottom: 0.5px solid var(--sand);
+    }
+    .community-what-card {
+      padding: 2.8rem 2.2rem;
+      border-right: 0.5px solid var(--sand);
+    }
+    .community-what-card:last-child { border-right: none; }
+    .community-what-icon { font-family: var(--serif); font-size: 38px; color: var(--gold); font-weight: 300; margin-bottom: 0.8rem; line-height: 1; }
+    .community-what-title { font-size: 12px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--bark); margin-bottom: 0.7rem; font-weight: 500; }
+    .community-what-desc { font-size: 13px; color: var(--text-body); line-height: 1.8; }
+
+    .community-join {
+      background: var(--terracotta);
+      padding: 4rem 3.5rem;
+      text-align: center;
+    }
+    .community-join-title {
+      font-family: var(--serif);
+      font-size: 38px;
+      font-weight: 300;
+      color: var(--walnut);
+      line-height: 1.3;
+      margin-bottom: 1rem;
+    }
+    .community-join-title em { font-style: italic; }
+    .community-join-sub { font-size: 13px; color: #4A2A10; line-height: 1.8; max-width: 480px; margin: 0 auto 2rem; }
+    .join-form { display: flex; gap: 10px; max-width: 440px; margin: 0 auto; }
+    .join-input {
+      flex: 1;
+      padding: 13px 16px;
+      background: rgba(255,255,255,0.3);
+      border: 1px solid rgba(255,255,255,0.5);
+      color: var(--walnut);
+      font-family: var(--sans);
+      font-size: 13px;
+      outline: none;
+    }
+    .join-input::placeholder { color: rgba(44,26,14,0.5); }
+
+    /* ════════════════════════════
+       SHARED FOOTER
+    ════════════════════════════ */
+    .site-footer {
+      background: var(--cream);
+      border-top: 0.5px solid var(--sand);
+      padding: 3rem 3.5rem 2rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .footer-logo {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 300;
+      letter-spacing: 0.06em;
+      color: var(--walnut-mid);
+      margin-bottom: 0.6rem;
+    }
+    .footer-logo em { font-style: italic; color: var(--terracotta); }
+    .footer-tagline { font-size: 12px; color: var(--text-muted); line-height: 1.7; margin-bottom: 1rem; }
+    .footer-col-label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.9rem; font-weight: 500; }
+    .footer-links { display: flex; flex-direction: column; gap: 7px; }
+    .footer-link { font-size: 12px; color: var(--text-body); cursor: pointer; text-decoration: none; transition: color 0.2s; }
+    .footer-link:hover { color: var(--terracotta); }
+    .footer-bottom {
+      border-top: 0.5px solid var(--sand);
+      padding-top: 1.2rem;
+      display: flex;
+      justify-content: space-between;
+    }
+    .footer-copy { font-size: 11px; color: var(--sand); }
+
+    /* ════════════════════════════
+       SHARED CTA STRIP
+    ════════════════════════════ */
+    .cta-strip {
+      background: var(--terracotta);
+      padding: 3.5rem 3rem;
+      text-align: center;
+    }
+    .cta-strip-title {
+      font-family: var(--serif);
+      font-size: 36px;
+      font-weight: 300;
+      color: var(--walnut);
+      line-height: 1.3;
+      margin-bottom: 0.8rem;
+    }
+    .cta-strip-title em { font-style: italic; }
+    .cta-strip-sub {
+      font-size: 13px;
+      color: #4A2A10;
+      line-height: 1.75;
+      margin-bottom: 2rem;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ════════════════════════════
+       RESPONSIVE
+    ════════════════════════════ */
+    @media (max-width: 768px) {
+      #site-nav { padding: 1rem 1.5rem; }
+      .nav-links, .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+
+      .home-hero,
+      .home-programs,
+      .about-hero,
+      .about-story,
+      .about-now,
+      .journal-hero,
+      .community-hero,
+      .programs-featured,
+      .journal-newsletter,
+      .footer-grid { grid-template-columns: 1fr; }
+
+      .home-hero-right { min-height: 260px; }
+      .about-hero-right { border-left: none; border-top: 0.5px solid var(--walnut-light); padding-left: 0; padding-top: 2rem; }
+      .about-story-left { border-right: none; border-bottom: 0.5px solid var(--sand); }
+      .about-stats { border-left: none; border-top: 0.5px solid var(--walnut-light); padding-left: 0; padding-top: 1.5rem; }
+
+      .home-pillars,
+      .beliefs-grid,
+      .community-what,
+      .programs-all-grid { grid-template-columns: 1fr; }
+
+      .pillar, .community-what-card { border-right: none; border-bottom: 0.5px solid var(--sand); }
+
+      .articles-grid,
+      .journal-grid { grid-template-columns: 1fr; }
+
+      .hero-title, .about-hero-title, .community-hero-title,
+      .programs-hero-title, .journal-hero-title { font-size: 38px; }
+
+      .community-stats { gap: 2rem; flex-wrap: wrap; }
+
+      .join-form { flex-direction: column; }
+
+      .programs-featured { grid-template-columns: 1fr; }
+      .programs-all-grid { grid-template-columns: 1fr 1fr; }
+
+      body { padding-bottom: 2rem; }
+
+      .home-hero-left, .programs-left,
+      .programs-hero, .journal-hero,
+      .community-hero, .about-hero { padding: 3rem 1.8rem; }
+
+      .home-journal, .home-programs .programs-left,
+      .home-programs .programs-right,
+      .journal-grid, .programs-all { padding: 2.5rem 1.8rem; }
+
+      .site-footer { padding: 2.5rem 1.8rem 1.5rem; }
+      .footer-grid { gap: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="site-nav">
+    <a class="nav-logo" onclick="showPage('home')"><em>Revive</em> Her</a>
+    <ul class="nav-links">
+      <li><a onclick="showPage('journal')" data-page="journal">Journal</a></li>
+      <li><a onclick="showPage('programs')" data-page="programs">Programs</a></li>
+      <li><a onclick="showPage('community')" data-page="community">Community</a></li>
+      <li><a onclick="showPage('about')" data-page="about">About</a></li>
+    </ul>
+    <a class="nav-cta" onclick="showPage('community')">Join Free</a>
+    <div class="nav-hamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ══════════════ HOME ══════════════ -->
+  <div id="page-home" class="page active">
+
+    <section class="home-hero">
+      <div class="home-hero-left">
+        <div class="hero-eyebrow">Holistic wellness for women</div>
+        <h1 class="hero-title">You were never<br>meant to run<br>on <em>empty.</em></h1>
+        <p class="hero-tagline">Holistic wellness for the woman who's done being depleted — and ready to reclaim her energy, radiance &amp; health.</p>
+        <div class="hero-btns">
+          <a class="btn-primary" onclick="showPage('about')">Start here</a>
+          <a class="btn-ghost" onclick="showPage('journal')">Read the journal</a>
+        </div>
+      </div>
+      <div class="home-hero-right">
+        <div class="hero-stat">
+          <div class="hero-stat-num">3.1k</div>
+          <div class="hero-stat-label">Women in the community</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">52</div>
+          <div class="hero-stat-label">Journal articles &amp; guides</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">6</div>
+          <div class="hero-stat-label">Deep-dive programs</div>
+        </div>
+        <div class="hero-pull">"I didn't know how tired I really was — until I wasn't anymore."</div>
+      </div>
+    </section>
+
+    <div class="ticker-wrap">
+      <div class="ticker-inner">
+        Energy &nbsp;·&nbsp; Radiance &nbsp;·&nbsp; Mindset &nbsp;·&nbsp; Rest &nbsp;·&nbsp; Nervous System &nbsp;·&nbsp; Hormonal Health &nbsp;·&nbsp; Inner Work &nbsp;·&nbsp; Vitality &nbsp;·&nbsp; Wholeness &nbsp;·&nbsp; Coming Home to Yourself &nbsp;&nbsp;&nbsp;&nbsp;
+        Energy &nbsp;·&nbsp; Radiance &nbsp;·&nbsp; Mindset &nbsp;·&nbsp; Rest &nbsp;·&nbsp; Nervous System &nbsp;·&nbsp; Hormonal Health &nbsp;·&nbsp; Inner Work &nbsp;·&nbsp; Vitality &nbsp;·&nbsp; Wholeness &nbsp;·&nbsp; Coming Home to Yourself &nbsp;&nbsp;&nbsp;&nbsp;
+      </div>
+    </div>
+
+    <section class="home-pillars">
+      <div class="pillar">
+        <div class="pillar-num">I</div>
+        <div class="pillar-title">Energy</div>
+        <p class="pillar-desc">Understand why you're exhausted and rebuild your reserves from the ground up — sleep, stress, nervous system, daily rhythm.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">II</div>
+        <div class="pillar-title">Mindset</div>
+        <p class="pillar-desc">Release the patterns and beliefs keeping you stuck. Come home to who you actually are beneath the roles you've been playing.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">III</div>
+        <div class="pillar-title">Radiance</div>
+        <p class="pillar-desc">The natural overflow of real restoration — vitality, confidence, and a glow that has nothing to do with a skincare routine.</p>
+      </div>
+    </section>
+
+    <section class="home-journal">
+      <div class="section-header">
+        <div class="section-label">From the journal</div>
+        <a class="section-link" onclick="showPage('journal')">All articles →</a>
+      </div>
+      <div class="articles-grid">
+        <div class="article-main" onclick="showPage('journal')">
+          <div class="article-tag">Energy · 8 min read</div>
+          <div class="article-title">Why you're exhausted even when you sleep <em>enough</em></div>
+          <div class="article-meta">Most recent — this week</div>
+        </div>
+        <div class="article-sm" onclick="showPage('journal')">
+          <div>
+            <div class="article-tag">Mindset</div>
+            <div class="article-sm-title">The difference between rest and <em>recovery</em></div>
+          </div>
+          <div class="article-sm-meta">5 min read</div>
+        </div>
+        <div class="article-sm" onclick="showPage('journal')">
+          <div>
+            <div class="article-tag">Radiance</div>
+            <div class="article-sm-title">Your skin isn't the problem. Your <em>nervous system</em> is.</div>
+          </div>
+          <div class="article-sm-meta">6 min read</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-programs">
+      <div class="programs-left">
+        <div class="programs-intro">Programs built around <em>real restoration</em> — not another 30-day fix</div>
+        <p class="programs-desc">Each deep dive addresses the root of depletion, not just the symptoms. Self-paced, practical, and grounded in what actually works for women's bodies and lives.</p>
+        <a class="btn-primary" onclick="showPage('programs')">See all programs</a>
+      </div>
+      <div class="programs-right">
+        <div class="program-card" onclick="showPage('programs')">
+          <div class="program-tag">Flagship program</div>
+          <div class="program-name"><em>The Revive Her Reset</em></div>
+          <div class="program-desc">A 6-week journey back to energy, clarity, and yourself.</div>
+        </div>
+        <div class="program-card" onclick="showPage('programs')">
+          <div class="program-tag">Deep dive</div>
+          <div class="program-name">Sleep &amp; the <em>Depleted Woman</em></div>
+          <div class="program-desc">Reclaim deep rest — and understand why willpower isn't enough.</div>
+        </div>
+        <div class="program-card" onclick="showPage('programs')">
+          <div class="program-tag">Coming soon</div>
+          <div class="program-name"><em>Nervous System</em> Foundations</div>
+          <div class="program-desc">Regulate, restore, and stop living in fight-or-flight.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-community">
+      <div class="community-label">The Circle — our free community</div>
+      <h2 class="community-title">You're not broken.<br>You're just <em>not supported yet.</em></h2>
+      <p class="community-sub">A private space for women doing the real work — honest conversations, shared wins, and support that reminds you you're not alone in any of this.</p>
+      <div class="community-stats">
+        <div>
+          <div class="c-stat-num">3.1k</div>
+          <div class="c-stat-label">Women in The Circle</div>
+        </div>
+        <div>
+          <div class="c-stat-num">Free</div>
+          <div class="c-stat-label">To join</div>
+        </div>
+        <div>
+          <div class="c-stat-num">Daily</div>
+          <div class="c-stat-label">Active conversations</div>
+        </div>
+      </div>
+      <a class="btn-primary" onclick="showPage('community')">Join The Circle free</a>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><em>Revive</em> Her</div>
+          <p class="footer-tagline">Holistic wellness for the woman who's done being depleted.</p>
+        </div>
+        <div>
+          <div class="footer-col-label">Explore</div>
+          <div class="footer-links">
+            <a class="footer-link" onclick="showPage('journal')">Journal</a>
+            <a class="footer-link" onclick="showPage('programs')">Programs</a>
+            <a class="footer-link" onclick="showPage('community')">The Circle</a>
+            <a class="footer-link" onclick="showPage('about')">About Morgan</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-label">Connect</div>
+          <div class="footer-links">
+            <a class="footer-link">Instagram</a>
+            <a class="footer-link">Facebook</a>
+            <a class="footer-link">Newsletter</a>
+            <a class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-label">Legal</div>
+          <div class="footer-links">
+            <a class="footer-link">Privacy Policy</a>
+            <a class="footer-link">Terms of Use</a>
+            <a class="footer-link">Disclaimer</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 Revive Her. All rights reserved.</span>
+        <span class="footer-copy">Built by a mother. For mothers. For all of us.</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <div id="page-about" class="page">
+
+    <section class="about-hero">
+      <div>
+        <div class="about-hero-eyebrow">About Morgan</div>
+        <h1 class="about-hero-title">She didn't find<br>wellness.<br><em>She survived</em><br>her way to it.</h1>
+        <p class="about-hero-sub">Revive Her was born from the kind of depletion most people don't talk about — the kind that builds through grief, single parenthood, trauma, and the relentless pressure to hold everything together anyway.</p>
+      </div>
+      <div class="about-hero-right">
+        <p class="about-pull">"I wasn't looking for a wellness journey. I was just trying to survive. And then one day, I realized surviving wasn't enough anymore."</p>
+        <p class="about-hero-note">Morgan is a mother of five — three births, a bonus daughter, and a fourth baby on the way — and the founder of Revive Her. She is in a new season of restoration, building this community in real time, in a real life.</p>
+      </div>
+    </section>
+
+    <section class="about-story">
+      <div class="about-story-left">
+        <div class="section-label">The seasons that built this</div>
+        <div class="chapter">
+          <div class="chapter-num">I</div>
+          <div>
+            <div class="chapter-title">The unraveling</div>
+            <p class="chapter-text">Divorce. Three small children. Shared custody that meant loving them fully half the time and aching for them the other half. There is a particular exhaustion that lives in that silence — in a house that should be loud.</p>
+          </div>
+        </div>
+        <div class="chapter">
+          <div class="chapter-num">II</div>
+          <div>
+            <div class="chapter-title">The grief</div>
+            <p class="chapter-text">While navigating single motherhood, Morgan's father spent nine months in a coma after a motorcycle accident. Nine months of hope, hospital waiting rooms, and holding herself together for her children while quietly breaking apart. He didn't make it.</p>
+          </div>
+        </div>
+        <div class="chapter">
+          <div class="chapter-num">III</div>
+          <div>
+            <div class="chapter-title">The accident</div>
+            <p class="chapter-text">Just before the first anniversary of her father's passing, a car accident left Morgan trapped — cut from the wreckage, facing a long physical recovery on top of everything her body and spirit were already carrying.</p>
+          </div>
+        </div>
+        <div class="chapter">
+          <div class="chapter-num">IV</div>
+          <div>
+            <div class="chapter-title">The return</div>
+            <p class="chapter-text">Now pregnant with her fourth child and mothering five, Morgan is in a new season. Not perfect. Not finished. But restored enough to reach back and take someone else's hand.</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-story-right">
+        <div class="blockquote">
+          <div class="blockquote-text">"Nobody tells you that you can be deeply grateful and completely depleted at the same time. I loved my children with everything I had — and I had nothing left."</div>
+          <div class="blockquote-attr">— Morgan, founder of Revive Her</div>
+        </div>
+        <div class="body-text">
+          <p>Revive Her wasn't born from a certification or a course. It was born from necessity — from a woman who had to figure out, piece by piece, how to come back to herself when every system was running on empty.</p>
+          <p>Through the divorce, the grief, the physical trauma, the pregnancies, Morgan discovered that women's depletion is rarely just one thing. It lives in the body, the mind, the identity, the nervous system. Healing it requires all of those layers to be seen.</p>
+          <p>That's what Revive Her is. A space that takes the whole woman seriously. That doesn't ask you to choose between your family and your health. A space that says: <em>you can be in the middle of it and still begin.</em></p>
+          <p>Morgan is building this community in real time, in a real life, with real mess. That's not in spite of her credibility. <em>It is the whole point of it.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-now">
+      <div>
+        <div class="about-now-label">Where Morgan is now</div>
+        <h2 class="about-now-title">A new season of <em>restoration</em> — in real time</h2>
+        <p class="about-now-text">Morgan isn't writing from the other side of a tidy transformation. She's pregnant, mothering five, healing, and building Revive Her alongside all of it. Because that's when women need this most — not when everything is sorted. Right now.</p>
+      </div>
+      <div class="about-stats">
+        <div>
+          <div class="about-stat-num">5</div>
+          <div class="about-stat-label">Children — ages 6, 6, 7 &amp; 8, with one on the way</div>
+        </div>
+        <div>
+          <div class="about-stat-num">3</div>
+          <div class="about-stat-label">Births that taught her what a woman's body truly needs to recover</div>
+        </div>
+        <div>
+          <div class="about-stat-num">1</div>
+          <div class="about-stat-label">Mission — help women stop surviving and start living again</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-beliefs">
+      <h2 class="about-beliefs-title">What Morgan believes — and what <em>Revive Her</em> is built on</h2>
+      <div class="beliefs-grid">
+        <div class="belief-card">
+          <div class="belief-mark">"</div>
+          <p class="belief-text">You are not broken. You are depleted. Those are very different things — and only one of them can truly be healed.</p>
+        </div>
+        <div class="belief-card">
+          <div class="belief-mark">"</div>
+          <p class="belief-text">Restoration isn't selfish. A woman who has refilled her own cup has something real to give — to her children, her relationships, her life.</p>
+        </div>
+        <div class="belief-card">
+          <div class="belief-mark">"</div>
+          <p class="belief-text">You don't have to be finished healing to start helping. The middle of the journey is where the most honest guidance lives.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-strip">
+      <h2 class="cta-strip-title">If any part of Morgan's story<br>sounds like <em>yours</em> — you belong here.</h2>
+      <p class="cta-strip-sub">Join thousands of women who are done being depleted and ready to come back to themselves.</p>
+      <a class="btn-primary" onclick="showPage('community')">Join The Circle free</a>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><em>Revive</em> Her</div>
+          <p class="footer-tagline">Holistic wellness for the woman who's done being depleted.</p>
+        </div>
+        <div>
+          <div class="footer-col-label">Explore</div>
+          <div class="footer-links">
+            <a class="footer-link" onclick="showPage('journal')">Journal</a>
+            <a class="footer-link" onclick="showPage('programs')">Programs</a>
+            <a class="footer-link" onclick="showPage('community')">The Circle</a>
+            <a class="footer-link" onclick="showPage('about')">About Morgan</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-label">Connect</div>
+          <div class="footer-links">
+            <a class="footer-link">Instagram</a>
+            <a class="footer-link">Facebook</a>
+            <a class="footer-link">Newsletter</a>
+            <a class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-label">Legal</div>
+          <div class="footer-links">
+            <a class="footer-link">Privacy Policy</a>
+            <a class="footer-link">Terms of Use</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 Revive Her. All rights reserved.</span>
+        <span class="footer-copy">Built by a mother. For mothers. For all of us.</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ══════════════ JOURNAL ══════════════ -->
+  <div id="page-journal" class="page">
+
+    <section class="journal-hero">
+      <div>
+        <div class="section-label">The Journal</div>
+        <h1 class="journal-hero-title">Words for the<br>woman who's<br><em>tired of pretending</em><br>she's fine.</h1>
+      </div>
+      <div class="journal-hero-right">
+        <p class="journal-hero-desc">Weekly essays on energy, mindset, rest, radiance, and what it really means to feel well as a woman — honest, practical, and written from inside a real life.</p>
+        <div class="journal-tags">
+          <span class="journal-tag active">All</span>
+          <span class="journal-tag">Energy</span>
+          <span class="journal-tag">Mindset</span>
+          <span class="journal-tag">Radiance</span>
+          <span class="journal-tag">Rest</span>
+          <span class="journal-tag">Motherhood</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="journal-grid">
+      <div class="journal-card">
+        <div class="journal-card-top">
+          <div class="journal-card-tag">Energy</div>
+          <div class="journal-card-title">Why you're exhausted even when you sleep <em>enough</em></div>
+        </div>
+        <div class="journal-card-bottom">
+          <span class="journal-card-meta">8 min read</span>
+          <span class="journal-card-read">Read →</span>
+        </div>
+      </div>
+      <div class="journal-card">
+        <div class="journal-card-top">
+          <div class="journal-card-tag">Mindset</div>
+          <div class="journal-card-title">The difference between rest and <em>recovery</em></div>
+        </div>
+        <div class="journal-card-bottom">
+          <span class="journal-card-meta">5 min read</span>
+          <span class="journal-card-read">Read →</span>
+        </div>
+      </div>
+      <div class="journal-card">
+        <div class="journal-card-top">
+          <div class="journal-card-tag">Radiance</div>
+          <div class="journal-card-title">Your skin isn't the problem. Your <em>nervous system</em> is.</div>
+        </div>
+        <div class="journal-card-bottom">
+          <span class="journal-card-meta">6 min read</span>
+          <span class="journal-card-read">Read →</span>
+        </div>
+      </div>
+      <div class="journal-card">
+        <div class="journal-card-top">
+          <div class="journal-card-tag">Motherhood</div>
+          <div class="journal-card-title">On building something while <em>still healing</em> yourself</div>
+        </div>
+        <div class="journal-card-bottom">
+          <span class="journal-card-meta">7 min read</span>
+          <span class="journal-card-read">Read →</span>
+        </div>
+      </div>
+      <div class="journal-card">
+        <div class="journal-card-top">
+          <div class="journal-card-tag">Rest</div>
+          <div class="journal-card-title">Why you wake up tired — and what to do about <em>it</em></div>
+        </div>
+        <div class="journal-card-bottom">
+          <span class="journal-card-meta">9 min read</span>
+          <span class="journal-card-read">Read →</span>
+        </div>
+      </div>
+      <div class="journal-card">
+        <div class="journal-card-top">
+          <div class="journal-card-tag">Energy</div>
+          <div class="journal-card-title">The season after survival — what <em>restoration</em> actually looks like</div>
+        </div>
+        <div class="journal-card-bottom">
+          <span class="journal-card-meta">10 min read</span>
+          <span class="journal-card-read">Read →</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="journal-newsletter">
+      <div>
+        <h2 class="newsletter-title">New essays, <em>every week.</em><br>Straight to your inbox.</h2>
+        <p class="newsletter-sub">No noise. No marketing speak. Just honest writing for women who are done pretending they're fine.</p>
+      </div>
+      <div>
+        <div class="newsletter-form">
+          <input class="newsletter-input" type="text" placeholder="Your first name" />
+          <input class="newsletter-input" type="email" placeholder="Your email address" />
+          <button class="btn-primary">Subscribe free</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><em>Revive</em> Her</div>
+          <p class="footer-tagline">Holistic wellness for the woman who's done being depleted.</p>
+        </div>
+        <div>
+          <div class="footer-col-label">Explore</div>
+          <div class="footer-links">
+            <a class="footer-link" onclick="showPage('journal')">Journal</a>
+            <a class="footer-link" onclick="showPage('programs')">Programs</a>
+            <a class="footer-link" onclick="showPage('community')">The Circle</a>
+            <a class="footer-link" onclick="showPage('about')">About Morgan</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-label">Connect</div>
+          <div class="footer-links">
+            <a class="footer-link">Instagram</a>
+            <a class="footer-link">Facebook</a>
+            <a class="footer-link">Newsletter</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-label">Legal</div>
+          <div class="footer-links">
+            <a class="footer-link">Privacy Policy</a>
+            <a class="footer-link">Terms of Use</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 Revive Her.</span>
+        <span class="footer-copy">Built by a mother. For mothers. For all of us.</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ══════════════ PROGRAMS ══════════════ -->
+  <div id="page-programs" class="page">
+
+    <section class="programs-hero">
+      <div class="programs-hero-eyebrow">Programs</div>
+      <h1 class="programs-hero-title">Real restoration.<br><em>Not another</em><br>30-day fix.</h1>
+      <p class="programs-hero-sub">Each program goes beneath the surface — addressing the root of depletion, not just its symptoms. Self-paced, honest, and built around women's real lives.</p>
+    </section>
+
+    <section class="programs-featured">
+      <div class="program-featured-left">
+        <div class="program-featured-tag">★ Flagship program</div>
+        <h2 class="program-featured-name"><em>The Revive Her</em> Reset</h2>
+        <p class="program-featured-desc">A 6-week guided journey back to energy, clarity, and yourself. The foundation of everything we do here — and the starting point for most women in this community.</p>
+        <p class="program-featured-detail"><strong>What's inside:</strong> 6 modules, weekly practices, a private community thread, and lifetime access. Work at your own pace, in your own life.</p>
+        <br/>
+        <a class="btn-primary">Enroll now</a>
+      </div>
+      <div class="program-featured-right">
+        <div class="program-module">
+          <div class="program-module-num">01</div>
+          <div class="program-module-title">Your baseline</div>
+          <p class="program-module-desc">Honest assessment of where your energy, mindset, and radiance actually are — without judgment.</p>
+        </div>
+        <div class="program-module">
+          <div class="program-module-num">02</div>
+          <div class="program-module-title">The roots of depletion</div>
+          <p class="program-module-desc">Understanding why you're running on empty — nervous system, identity, patterns, and pace.</p>
+        </div>
+        <div class="program-module">
+          <div class="program-module-num">03</div>
+          <div class="program-module-title">Rebuilding energy</div>
+          <p class="program-module-desc">Practical, sustainable practices — not another morning routine you'll abandon in two weeks.</p>
+        </div>
+        <div class="program-module">
+          <div class="program-module-num">04</div>
+          <div class="program-module-title">Reclaiming your mind</div>
+          <p class="program-module-desc">Releasing the inner narrative keeping you stuck, small, and exhausted by your own thoughts.</p>
+        </div>
+        <div class="program-module">
+          <div class="program-module-num">05</div>
+          <div class="program-module-title">Radiance from within</div>
+          <p class="program-module-desc">The physical and spiritual markers of real restoration — and how to sustain them.</p>
+        </div>
+        <div class="program-module">
+          <div class="program-module-num">06</div>
+          <div class="program-module-title">Your new baseline</div>
+          <p class="program-module-desc">Integrating everything into a life that actually supports the woman you're becoming.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="programs-all">
+      <div class="section-label">All programs</div>
+      <div class="programs-all-grid">
+        <div class="program-all-card">
+          <div class="program-all-tag">Deep dive</div>
+          <div class="program-all-name">Sleep &amp; the <em>Depleted Woman</em></div>
+          <p class="program-all-desc">Reclaim deep rest — and understand why willpower and melatonin aren't enough. Built for the woman whose nervous system hasn't fully exhaled in years.</p>
+          <div class="program-all-meta">Self-paced · 4 modules</div>
+        </div>
+        <div class="program-all-card">
+          <div class="program-all-tag">Coming soon</div>
+          <div class="program-all-name"><em>Nervous System</em> Foundations</div>
+          <p class="program-all-desc">Regulate, restore, and stop living in fight-or-flight. The course most women didn't know they needed until they took it.</p>
+          <div class="program-all-meta">Join waitlist</div>
+        </div>
+        <div class="program-all-card">
+          <div class="program-all-tag">Coming soon</div>
+          <div class="program-all-name">Motherhood &amp; <em>Identity</em></div>
+          <p class="program-all-desc">For the woman who became a mother and lost herself in the process — and is ready to find out who she is now.</p>
+          <div class="program-all-meta">Join waitlist</div>
+        </div>
+        <div class="program-all-card">
+          <div class="program-all-tag">Coming soon</div>
+          <div class="program-all-name"><em>After Grief</em></div>
+          <p class="program-all-desc">How to rebuild your energy and sense of self after profound loss — gently, honestly, and without rushing the process.</p>
+          <div class="program-all-meta">Join waitlist</div>
+        </div>
+        <div class="program-all-card">
+          <div class="program-all-tag">Coming soon</div>
+          <div class="program-all-name">Radiance &amp; <em>the Body</em></div>
+          <p class="program-all-desc">Real vitality from the inside out — hormones, gut health, skin, and the truth about what depletes and restores a woman's glow.</p>
+          <div class="program-all-meta">Join waitlist</div>
+        </div>
+        <div class="program-all-card">
+          <div class="program-all-tag">Coming soon</div>
+          <div class="program-all-name">The <em>Single Mother's</em> Reset</div>
+          <p class="program-all-desc">For the woman doing it largely alone — rebuilding energy, identity, and hope when the weight of it all belongs only to her.</p>
+          <div class="program-all-meta">Join waitlist</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-strip">
+      <h2 class="cta-strip-title">Not sure where to start?<br><em>Start with The Circle.</em></h2>
+      <p class="cta-strip-sub">Join our free community first. Most women find their program from inside the conversation.</p>
+      <a class="btn-primary" onclick="showPage('community')">Join free</a>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><em>Revive</em> Her</div>
+          <p class="footer-tagline">Holistic wellness for the woman who's done being depleted.</p>
+        </div>
+        <div>
+          <div class="footer-col-label">Explore</div>
+          <div class="footer-links">
+            <a class="footer-link" onclick="showPage('journal')">Journal</a>
+            <a class="footer-link" onclick="showPage('programs')">Programs</a>
+            <a class="footer-link" onclick="showPage('community')">The Circle</a>
+            <a class="footer-link" onclick="showPage('about')">About Morgan</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-label">Connect</div>
+          <div class="footer-links">
+            <a class="footer-link">Instagram</a>
+            <a class="footer-link">Facebook</a>
+            <a class="footer-link">Newsletter</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-label">Legal</div>
+          <div class="footer-links">
+            <a class="footer-link">Privacy Policy</a>
+            <a class="footer-link">Terms of Use</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 Revive Her.</span>
+        <span class="footer-copy">Built by a mother. For mothers. For all of us.</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ══════════════ COMMUNITY ══════════════ -->
+  <div id="page-community" class="page">
+
+    <section class="community-hero">
+      <div>
+        <div class="section-label">The Circle</div>
+        <h1 class="community-hero-title">A sisterhood of women<br><em>coming home</em><br>to themselves.</h1>
+        <p class="community-hero-sub">This is more than a wellness community. It's a gathering place — for honest conversations, real transformation, and women who are done pretending to be fine.</p>
+        <a class="btn-terra" style="margin-top:0.5rem;">Join The Circle free</a>
+      </div>
+      <div>
+        <div class="community-testimonials">
+          <div class="testimonial">
+            <div class="testimonial-text">"I didn't realize how alone I felt until I wasn't anymore. This community changed something in me."</div>
+            <div class="testimonial-name">— Sarah M., member since 2025</div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial-text">"Morgan doesn't pretend she has it all figured out. That's exactly why I trust her."</div>
+            <div class="testimonial-name">— Danielle R., member since 2024</div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial-text">"For the first time in years, I feel like someone actually sees what I'm carrying."</div>
+            <div class="testimonial-name">— Jamie K., member since 2025</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="community-what">
+      <div class="community-what-card">
+        <div class="community-what-icon">I</div>
+        <div class="community-what-title">Real conversations</div>
+        <p class="community-what-desc">A private space to share what's actually going on — without performing wellness or pretending you're further along than you are.</p>
+      </div>
+      <div class="community-what-card">
+        <div class="community-what-icon">II</div>
+        <div class="community-what-title">Weekly prompts</div>
+        <p class="community-what-desc">Morgan drops weekly reflection prompts, journal starters, and practices directly inside The Circle — things you won't find on the public feed.</p>
+      </div>
+      <div class="community-what-card">
+        <div class="community-what-icon">III</div>
+        <div class="community-what-title">Women who get it</div>
+        <p class="community-what-desc">Mothers, daughters, survivors, rebuilders. Women in every season — and every one of them knows what it feels like to be running on empty.</p>
+      </div>
+    </section>
+
+    <section class="community-join">
+      <h2 class="community-join-title">You don't have to be okay<br>to walk through the door.<br><em>That's the whole point.</em></h2>
+      <p class="community-join-sub">The Circle is free. It always will be. Because the first thing a depleted woman needs isn't a price tag — it's a place to belong.</p>
+      <div class="join-form">
+        <input class="join-input" type="text" placeholder="Your first name" />
+        <input class="join-input" type="email" placeholder="Your email address" />
+      </div>
+      <br/>
+      <button class="btn-primary">Join The Circle — it's free</button>
+      <p style="font-size:11px;color:#4A2A10;margin-top:1rem;letter-spacing:0.06em;">No spam. No pressure. Unsubscribe any time.</p>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><em>Revive</em> Her</div>
+          <p class="footer-tagline">Holistic wellness for the woman who's done being depleted.</p>
+        </div>
+        <div>
+          <div class="footer-col-label">Explore</div>
+          <div class="footer-links">
+            <a class="footer-link" onclick="showPage('journal')">Journal</a>
+            <a class="footer-link" onclick="showPage('programs')">Programs</a>
+            <a class="footer-link" onclick="showPage('community')">The Circle</a>
+            <a class="footer-link" onclick="showPage('about')">About Morgan</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-label">Connect</div>
+          <div class="footer-links">
+            <a class="footer-link">Instagram</a>
+            <a class="footer-link">Facebook</a>
+            <a class="footer-link">Newsletter</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-label">Legal</div>
+          <div class="footer-links">
+            <a class="footer-link">Privacy Policy</a>
+            <a class="footer-link">Terms of Use</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 Revive Her.</span>
+        <span class="footer-copy">Built by a mother. For mothers. For all of us.</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function showPage(name) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById('page-' + name).classList.add('active');
+      document.querySelectorAll('.nav-links a').forEach(a => {
+        a.classList.toggle('active', a.dataset.page === name);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    window.addEventListener('scroll', () => {
+      document.getElementById('site-nav').classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    document.querySelectorAll('.journal-tag').forEach(tag => {
+      tag.addEventListener('click', () => {
+        document.querySelectorAll('.journal-tag').forEach(t => t.classList.remove('active'));
+        tag.classList.add('active');
+      });
+    });
+
+    function toggleMobileNav() {
+      const nav = document.getElementById('site-nav');
+      nav.classList.toggle('mobile-open');
+    }
+  </script>
+</body>
+</html>
